@@ -1,8 +1,8 @@
-name: frases_diarias
-description: "Frases Diárias — inspiração premium todos os dias."
+﻿name: frases_diarias
+description: "Frases DiÃ¡rias â€” inspiraÃ§Ã£o premium todos os dias."
 publish_to: 'none'
 
-version: 1.0.0+2
+version: 1.0.1+3
 
 environment:
   sdk: ^3.12.1
@@ -10,7 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-    # localização (base para 64 idiomas)
+    # localizaÃ§Ã£o (base para 64 idiomas)
   flutter_localizations:
     sdk: flutter
 
@@ -34,7 +34,7 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   flutter_launcher_icons: ^0.14.4
 
-# Ícone do app (navy + sol dourado). Rodar: dart run flutter_launcher_icons
+# Ãcone do app (navy + sol dourado). Rodar: dart run flutter_launcher_icons
 flutter_launcher_icons:
   android: true
   ios: false
