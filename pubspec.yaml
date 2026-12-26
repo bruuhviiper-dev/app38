@@ -2,7 +2,7 @@
 description: "Frases DiÃ¡rias â€” inspiraÃ§Ã£o premium todos os dias."
 publish_to: 'none'
 
-version: 1.0.1+5
+version: 1.0.1+6
 
 environment:
   sdk: ^3.12.1
